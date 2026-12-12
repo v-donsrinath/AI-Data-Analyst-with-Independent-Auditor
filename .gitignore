@@ -1,0 +1,23 @@
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+credentials/
+secrets/
+
+# n8n local data
+.n8n/
+database.sqlite
+database.sqlite-*
+
+# Logs
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Dependencies
+node_modules/
