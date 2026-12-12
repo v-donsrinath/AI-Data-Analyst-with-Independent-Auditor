@@ -1,0 +1,9 @@
+OrderID,Region,Product,Sales,Quantity,Status
+201,Chennai,Laptop,60000,1,Completed
+202,Hyderabad,Phone,25000,1,Completed
+203,Mumbai,Tablet,30000,2,Completed
+204,Delhi,Laptop,70000,1,Completed
+205,Chennai,Phone,20000,1,Completed
+206,Hyderabad,Laptop,55000,1,Refunded
+207,Mumbai,Phone,15000,1,Completed
+208,Delhi,Tablet,25000,1,Completed

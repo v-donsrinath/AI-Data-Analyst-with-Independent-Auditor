@@ -1,0 +1,13 @@
+OrderID,Region,Product,Sales,Quantity,Status
+101,Hyderabad,Laptop,60000,1,Completed
+102,Hyderabad,Laptop,55000,1,Completed
+103,Hyderabad,Tablet,20000,1,Completed
+104,Mumbai,Laptop,64000,1,Completed
+105,Mumbai,Phone,20000,1,Completed
+106,Delhi,Laptop,41000,1,Completed
+107,Delhi,Phone,32000,1,Completed
+108,Delhi,Tablet,14000,1,Completed
+109,Bengaluru,Laptop,68000,1,Completed
+110,Bengaluru,Tablet,20000,1,Completed
+111,Mumbai,Phone,18000,1,Refunded
+112,Delhi,Laptop,52000,1,Refunded

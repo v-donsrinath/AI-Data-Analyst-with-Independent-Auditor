@@ -1,0 +1,6 @@
+OrderID,Region,Product,Sales,Quantity,Status
+301,Hyderabad,Laptop,60000,1,Completed
+302,Mumbai,Phone,abc,2,Completed
+303,Delhi,Tablet,-15000,1,Completed
+304,Chennai,Laptop,45000,-2,Completed
+305,Mumbai,Phone,20000,1,Unknown
